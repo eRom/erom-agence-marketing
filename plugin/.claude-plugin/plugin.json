@@ -1,0 +1,14 @@
+{
+  "$schema": "https://www.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "erom-marketing",
+  "description": "Écrire, relire et entretenir les voix de marque eRom : un magasin de voix local (socle + trois personas : institut, perso, business) créé et affiné par la skill voix, une skill de rédaction qui écrit avec la voix du persona et refuse d'écrire sans elle, une skill de relecture qui juge en six passes avec findings sourcés, et une grille anti-tics IA commune.",
+  "version": "0.2.0",
+  "author": {
+    "name": "Romain Ecarnot",
+    "url": "https://github.com/eRom"
+  },
+  "repository": "https://github.com/eRom/erom-agence-marketing",
+  "license": "MIT",
+  "keywords": ["marketing", "brand-voice", "voix", "redaction", "relecture"],
+  "skills": "./skills/"
+}
