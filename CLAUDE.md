@@ -39,7 +39,7 @@ met en cause » survit, donc c'est de la voix.
 | | `institut` | `perso` (alias geek) | `business` |
 |---|---|---|---|
 | Ce que c'est | sujets sérieux, professionnels ou institutionnels, rien à vendre | Romain constructeur, écrivant pour une communauté de praticiens | Romain entrepreneur, la casquette « my own business » : vendre son travail sans pression |
-| Clients connus | `~/dev/macronisme-le-bilan`, courriers banque/état | le Circle de Renaud Dékode, LinkedIn technique | `~/dev/EROM-HQ/business/formation-public` |
+| Clients connus | `~/dev/macronisme-le-bilan`, courriers banque/état | le Circle de Renaud Dékode, LinkedIn technique | `~/dev/EROM-HQ/_archives_/business/formation-public` |
 | Registre | nous, impersonnel, sobre, daté, sourcé, sans adjectif de renfort | direct, première personne, humour qui crève la baudruche | je incarné, chaleureux, concret |
 | Jargon technique | traduit ou évité | nommé sans traduction, l'audience le connaît | interdit ou traduit, le public a peur d'être largué |
 | Preuve admise | source datée et gradable, évaluation officielle, témoignage attribué | l'architecture montrée, le chiffre mesuré sur son propre cas | scène vécue, témoignage d'ancien, avant/après mesuré |
